@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Angel Reyes | IT Student | GDSC Officer | DevCon 2025 Attendee | Portfolio"/>
+  <title>Angel Reyes | IT Student & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP HEADER WITH NAVIGATION (ONLY ONE) -->
+  <header class="top-header" id="topHeader">
+    <div class="header-container">
+      <nav class="top-nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certs" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="header-actions">
+        <!-- THEME TOGGLE -->
+        <div class="theme-toggle" id="themeToggle">
+          <span class="toggle-icon">🌙</span>
+          <div class="toggle-track" id="toggleTrack">
+            <div class="toggle-thumb"></div>
+          </div>
+          <span class="toggle-icon">☀️</span>
+        </div>
+      </div>
+      
+      <!-- Mobile menu button -->
+      <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation (hidden on desktop) -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#experience" class="mobile-nav-link">Experience</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#certs" class="mobile-nav-link">Certifications</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- PROFILE IMAGE MODAL -->
+  <div id="imageModal" class="image-modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modalImage">
+    <div class="modal-caption">Angel Reyes</div>
+  </div>
+
+  <!-- SCREENSHOT GALLERY MODAL -->
+  <div id="screenshotModal" class="screenshot-modal">
+    <span class="screenshot-modal-close">&times;</span>
+    <div class="screenshot-modal-content">
+      <div class="screenshot-header">
+        <h3>📱 Class Schedule & Activity Deadline Reminder</h3>
+        <p>App Screenshots & Dashboard Proof</p>
+      </div>
+      <div class="screenshot-gallery">
+        <div class="screenshot-item">
+          <img src="images/act dash.png" alt="Activities Dashboard" onclick="openFullImage(this.src)">
+          <div class="screenshot-caption">Activities & Deadlines Dashboard</div>
+        </div>
+        <div class="screenshot-item">
+          <img src="images/dash .png" alt="Attendance Dashboard" onclick="openFullImage(this.src)">
+          <div class="screenshot-caption">Attendance Tracker Dashboard</div>
+        </div>
+        <div class="screenshot-item">
+          <img src="images/activit dash.png" alt="Activities View" onclick="openFullImage(this.src)">
+          <div class="screenshot-caption">Tasks & Assignments View</div>
+        </div>
+        <div class="screenshot-item">
+          <img src="images/attendances.png" alt="Attendance View" onclick="openFullImage(this.src)">
+          <div class="screenshot-caption">Class Attendance View</div>
+        </div>
+        <div class="screenshot-item">
+          <img src="images/dashboard.png" alt="Main Dashboard" onclick="openFullImage(this.src)">
+          <div class="screenshot-caption">Main Dashboard Overview</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL SIZE IMAGE MODAL -->
+  <div id="fullImageModal" class="full-image-modal">
+    <span class="full-image-close">&times;</span>
+    <img class="full-modal-content" id="fullModalImage">
+  </div>
+
+  <!-- SIDEBAR (PROFILE ON THE SIDE) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-avatar">
+        <img src="images/prof.jpg" alt="Angel Reyes" onclick="openModal(this.src)">
+      </div>
+      <h3>Angel Reyes</h3>
+      <p>IT Student & Developer</p>
+    </div>
+    <div class="sidebar-contact">
+      <p><span>📧</span> angelreyesdaque18@gmail.com</p>
+      <p><span>📱</span> 09658647719</p>
+      <p><span>📍</span> Cagayan de Oro, PH</p>
+    </div>
+    <div class="sidebar-social">
+      <a href="https://github.com/iamoiiely" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/angel-reyes-309a55349/" target="_blank">LinkedIn</a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- HERO SECTION -->
+      <section id="home" class="hero fade-in">
+        <div class="hero-badge-group">
+          <span class="hero-badge">✨ Available for opportunities</span>
+        </div>
+        <h1 class="hero-name">Angel <span class="highlight">Reyes</span></h1>
+        <p class="hero-location">📍 Cagayan de Oro City, Philippines</p>
+        <div class="hero-roles">
+          <span class="role-tag highlight">IT Student</span>
+          <span class="role-tag">PHP Developer</span>
+          <span class="role-tag">GDSC External Officer</span>
+          <span class="role-tag">Web Developer</span>
+        </div>
+        <p class="hero-description">
+          Passionate IT student and developer with experience in building web and mobile applications. 
+          GDSC External Officer and DevCon 2025 attendee.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">📧 Contact Me</a>
+          <a href="#projects" class="btn btn-ghost">📱 View Projects</a>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="fade-in">
+        <p class="sec-title">About Me</p>
+        <div class="about-text">
+          <p>I'm Angel Reyes, an Information Technology student dedicated to building innovative software solutions. I specialize in web development using PHP, HTML, CSS, and Java, with growing expertise in mobile app development.</p>
+          <p style="margin-top: 14px;">As an External Officer of the Google Developer Student Clubs (GDSC), I help connect students with tech communities and learning opportunities. I attended Devcon 2025 in Cagayan de Oro City, gaining valuable insights into the latest trends in software development.</p>
+          <p style="margin-top: 14px;">I've earned my Computer Programming 2 certificate in Java and continuously work on projects that solve real-world problems.</p>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE SECTION -->
+      <section id="experience" class="fade-in">
+        <p class="sec-title">Experience</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="tl-year">2025</span>
+            <div class="tl-body">
+              <span class="tl-role">External Officer</span>
+              <span class="tl-org">Google Developer Student Clubs (GDSC)</span>
+              <span class="tl-desc">Leading external relations, organizing tech events, and connecting students with industry opportunities.</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="tl-year">2025</span>
+            <div class="tl-body">
+              <span class="tl-role">Devcon 2025 Attendee</span>
+              <span class="tl-org">Developer Community Event · Cagayan de Oro City</span>
+              <span class="tl-desc">Participated in workshops and networking sessions with industry professionals.</span>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="tl-year">Present</span>
+            <div class="tl-body">
+              <span class="tl-role">BS Information Technology</span>
+              <span class="tl-org">University of Science and Technology of Southern Philippines</span>
+              <span class="tl-desc">Focusing on software development, web technologies, and database management.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECH STACK SECTION -->
+      <section id="skills" class="fade-in">
+        <p class="sec-title">Tech Stack</p>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <p class="skill-group-name">Frontend</p>
+            <div class="skill-pills">
+              <span class="pill main">HTML5</span>
+              <span class="pill main">CSS3</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Bootstrap</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <p class="skill-group-name">Backend & Programming</p>
+            <div class="skill-pills">
+              <span class="pill main">PHP</span>
+              <span class="pill main">Java</span>
+              <span class="pill">C#</span>
+              <span class="pill">MySQL</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <p class="skill-group-name">Tools & Platforms</p>
+            <div class="skill-pills">
+              <span class="pill">VS Code</span>
+              <span class="pill">Git</span>
+              <span class="pill">GitHub</span>
+              <span class="pill">Vercel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="fade-in">
+        <p class="sec-title">Projects</p>
+        
+        <!-- Mobile App Project - CLICKABLE FOR SCREENSHOTS -->
+        <div class="project-category">
+          <h3 class="category-title">📱 Mobile Applications</h3>
+          <div class="projects-grid">
+            <div class="project-card featured" onclick="openScreenshotModal()">
+              <span class="project-title">📅 Class Schedule & Activity Deadline Reminder</span>
+              <span class="project-desc">A comprehensive mobile app that helps students track class schedules, assignments, and deadlines with real-time reminders.</span>
+              <div class="project-features">
+                <span>✅ Attendance Tracking</span>
+                <span>✅ Deadline Alerts</span>
+                <span>✅ Calendar View</span>
+              </div>
+              <span class="project-lang">Flutter · Firebase · Dart</span>
+              <div class="screenshot-hint">
+                📸 Click to view app screenshots & proof
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Applications -->
+        <div class="project-category">
+          <h3 class="category-title">💻 Web Applications</h3>
+          <div class="projects-grid">
+            <div class="project-card">
+              <span class="project-title">💰 Payroll Management System</span>
+              <span class="project-desc">A comprehensive payroll system for managing employee salaries, deductions, and generating payslips.</span>
+              <span class="project-lang">PHP · MySQL · Bootstrap</span>
+            </div>
+            <div class="project-card">
+              <span class="project-title">🚌 Bus Ticketing System</span>
+              <span class="project-desc">Online bus reservation and ticketing platform with seat selection and payment integration.</span>
+              <span class="project-lang">PHP · MySQL · JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academic Projects -->
+        <div class="project-category">
+          <h3 class="category-title">🎓 Academic Projects</h3>
+          <div class="projects-grid">
+            <div class="project-card">
+              <span class="project-title">📊 Student Grade Tracker</span>
+              <span class="project-desc">Web app to manage and compute student grades with GPA calculation.</span>
+              <span class="project-lang">PHP · HTML · CSS</span>
+            </div>
+            <div class="project-card">
+              <span class="project-title">📚 Library Management System</span>
+              <span class="project-desc">Book borrowing and return system with admin dashboard.</span>
+              <span class="project-lang">PHP · MySQL · Bootstrap</span>
+            </div>
+            <div class="project-card">
+              <span class="project-title">☕ Java ATM Simulator</span>
+              <span class="project-desc">Console-based ATM simulation demonstrating OOP principles in Java.</span>
+              <span class="project-lang">Java</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS SECTION -->
+      <section id="certs" class="fade-in">
+        <p class="sec-title">Certifications</p>
+        <div class="cert-list">
+          <div class="cert-item">
+            <div class="cert-icon">☕</div>
+            <div>
+              <p class="cert-name">Computer Programming 2 – Java</p>
+              <p class="cert-issuer">University Certificate · 2025</p>
+            </div>
+          </div>
+          <div class="cert-item">
+            <div class="cert-icon">🌐</div>
+            <div>
+              <p class="cert-name">Devcon 2025 Attendance Certificate</p>
+              <p class="cert-issuer">Developer Community · Cagayan de Oro City · 2025</p>
+            </div>
+          </div>
+          <div class="cert-item">
+            <div class="cert-icon">🔵</div>
+            <div>
+              <p class="cert-name">Google Developer Student Clubs Officer</p>
+              <p class="cert-issuer">GDSC · External Officer · 2025</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="fade-in">
+        <p class="sec-title">Contact</p>
+        <div class="contact-container">
+          <div class="contact-text">
+            <p>I'm currently open to freelance opportunities, internships, or full-time roles. Feel free to reach out!</p>
+            <div class="contact-details">
+              <p><span>📧</span> angelreyesdaque18@gmail.com</p>
+              <p><span>📱</span> 09658647719</p>
+              <p><span>📍</span> Cagayan de Oro, Philippines</p>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com/iamoiiely" target="_blank">GitHub</a>
+              <a href="https://www.linkedin.com/in/angel-reyes-309a55349/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-copy">© 2026 Angel Reyes. All rights reserved.</span>
+        <div class="social-links">
+          <a href="https://github.com/iamoiiely" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/angel-reyes-309a55349/" target="_blank">LinkedIn</a>
+          <a href="mailto:angelreyesdaque18@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
